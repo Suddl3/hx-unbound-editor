@@ -1,5 +1,7 @@
 # HX Unbound Editor
 
+> **Paused: this editor is not maintained.** It has had no work since early November 2026 and gets no support. The current editor is [HX Edit Unbound](https://github.com/Suddl3/hx-edit-unbound), which is built on Line 6's own HX Edit. This repository stays up as a reference.
+
 Part of the [HX Unbound community](https://github.com/Suddl3/hx-unbound). Find the other independent projects in the [community directory](https://github.com/Suddl3/hx-unbound/blob/main/PROJECTS.md).
 
 **Repository moved:** this editor was previously at `Suddl3/hx-unbound`. That address now hosts the community hub. For an existing editor checkout, update its remote before fetching or pushing:

@@ -708,7 +708,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "8baaf39d4cac5ebeafed7d5192161f3798b18a7cf04d778a205ccd85c8801dcf",
+      "sha256": "12c4ec9919bbab1f088c6cd45863a22f49e31d2a8db191f08e8588c12f65b96b",
       "source": "publication/package-template/README.md",
       "changes": []
     },
